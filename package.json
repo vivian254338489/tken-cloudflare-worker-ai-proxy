@@ -1,0 +1,17 @@
+{
+  "name": "tken-cloudflare-worker-ai-proxy",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "openai-compatible",
+    "ai-proxy",
+    "ai-gateway",
+    "tken"
+  ],
+  "homepage": "https://www.tken.shop/?utm_source=github&utm_medium=package_json&utm_campaign=tken_cloudflare_worker_ai_proxy"
+}
